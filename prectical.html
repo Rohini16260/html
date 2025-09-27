@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design demo</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color:olive;
+}
+h1{
+    text-align: center;
+background-color: white;
+text-decoration: solid black;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  height: 170px;
+  padding: 70px;
+  margin: 0;
+  color: #0e0b0b;
+  font-size: 70px;
+}
+nav {
+    text-align: center;
+    padding-left: 30px;
+ background-color: #fff;
+    
+}
+nav a{
+    margin: 35px;
+    text-decoration:none;
+    color: #0e0b0b;
+    font-weight: bold;
+    font-size: 35px;
+}
+nav a:hover{
+    color: #9e1c1c;
+}
+.container{
+    padding: 40px 10px;
+}
+h2{
+    margin-top: 20px;
+    color: solid black;
+    padding-left: 60px; 
+    font-size: 60px;
+}
+ul{
+    margin-left: 30px;
+    list-style-type: style !important; 
+    font-size: 20px;
+}
+li{
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: bolder;
+    
+}
+table{
+    width:30%;
+    margin: auto;
+    background-color: rgb(32, 209, 218);
+    margin-left: 10px;
+}
+table th{
+    background:rgba(20, 95, 164, 0.267);
+    font-size: 40px;
+    text-align: center;
+     border-bottom: 2px solid #212020;
+
+}
+table td{
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #212020;
+    font-size: 20px;
+}
+
+footer{
+    text-align:center;
+    padding: 30px;
+    margin-top: 30px;
+    background-color: #243447;
+    color: #0e0b0b;
+    font-weight: bold;
+    font-size: 40px;
+    letter-spacing: 2px;
+    font-family: serif;
+    border-radius: 20px;
+}
+
+  </style>
+</head>
+<body>
+    <header>
+            <h1> * CSS Beautiful Design Demo *</h1>
+            <nav>
+             <a href="Home">Home</a>
+            <a href="About">About</a>
+            <a href="Services">Services</a>
+            <a href="Contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+            <h2>* NORMAL CSS LIST</h2>
+            <ul><br><br>
+                <li> HTML basics</li><br>
+                <li> CSS styling</li><br>
+                <li> Javascript functions</li><br>
+            </ul>
+       <br>
+            <h2>* LIST WITH IMAGE MAKER</h2>
+          <ul><br>
+            <li>Beautiful Design</li>
+            <img src="https://infinityprosoft.in/wp-content/uploads/2024/07/what-is-web-design.webp" alt="" height="250px" width="350px"><br><br>
+            <li>Responsive Layout</li>
+            <img src="data:image/jpeg;base64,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" alt="" height="350px" width="350px"><br><br>
+            <li>Creative Ui</li>
+            <img src="https://d2qt3hjxf3fk7j.cloudfront.net/wp-content/uploads/2023/06/20192554/UX-UI-1024x614.png" alt="" height="250px" width="350px">
+</ul><br>
+<h2>* STYLES CSS TABLE</h2>
+    <table>
+        <tr>
+            <th>course</th>
+            <th>duration</th>
+        </tr>
+        <tr>
+            <td>HTML & CSS</td>
+            <td> 1 month</td>
+        </tr>
+        <tr>
+            <td>Javascript</td>
+            <td>1.5 months</td>
+        </tr>
+        <tr>
+            <td>reactjs</td>
+            <td>2 months</td>
+            
+        </tr>
+    </table>
+
+<footer>* DESIGNED WITH LOVE USING CSS *</footer>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>job application form</title>
+</head>
+  <style>
+    body {
+      background-color: #0a3d62;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #000;
+    }
+
+    .container {
+      background-color: white;
+      width: 80%;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      font-size: 36px;
+      margin-top: 30px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+    .submit-btn {
+      margin-top: 20px;
+      background-color: red;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .submit-btn:hover {
+      background-color: darkred;
+    }
+  </style>
+</head>
+<body>
+  <h1>PROJECTS</h1>
+  <div class="container">
+    <h2>Job Application <span style="color: blue;">(Web)</span></h2>
+    <form>
+      <div class="row">
+        <div>
+          <label>First Name</label>
+          <input type="text" name="firstName">
+        </div>
+        <div>
+          <label>Last Name</label>
+          <input type="text" name="lastName">
+        </div>
+      </div>
+
+      <label>Email</label>
+      <input type="email" name="email">
+
+      <label>Job Role</label>
+      <select name="jobRole">
+        <option>Select Job Role</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Designer</option>
+      </select>
+
+      <label>Address</label>
+      <textarea name="address" rows="3"></textarea>
+
+      <div class="row">
+        <div>
+          <label>City</label>
+          <input type="text" name="city">
+        </div>
+        <div>
+          <label>Pincode</label>
+          <input type="text" name="pincode">
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Start Date</label>
+          <input type="date" name="startDate" value="2022-01-12">
+        </div>
+        <div>
+          <label>Upload Your CV</label>
+          <input type="file" name="cv">
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Apply Now</button>
+    </form>
+  </div>
+</body>
+</html>

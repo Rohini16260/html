@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My css display website</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        } 
+        header{
+            display: block;
+            background-color: lightblue;
+            text-align: center;
+            padding: 30px;
+            font-size: 40PX;
+            height: 150px;
+            text-shadow: plum 7px 2px 4px;
+            
+        }
+        nav{
+            background-color: rgb(63, 61, 61);
+            padding: 20px;
+            font-size: 50PX;
+            text-align: center;
+
+        }
+        nav a{
+            display: inline-block;
+            padding: 20px 35PX;
+            margin: 2px;
+            background-color: gray;
+            color: rgb(10, 10, 10);
+            text-decoration: none;
+            text-align: center;
+        
+        
+        }
+        nav a:hover{
+            background-color: black;
+        }
+        .main{
+            display: flex;
+            flex-wrap: wrap;
+            
+
+        }
+        .sidebar{
+            width:30%;
+            background-color: #f0f0f0;
+            padding: 50px;
+            font-size: 100px;
+            display: table;
+            border: 1px solid black;
+
+        }
+      
+        .content{
+            font-size: 50px;
+            background-color: #fff;
+            padding: 20px;
+            font-family: sans-serif;
+            
+        }
+        .contact{
+            display: table;
+            border: 1px solid black;
+            margin: 10px 0;
+            width: 150px;
+            height: 50px;
+            border-radius: 25px;
+             font-size: 50px;
+             padding: 40px;
+            
+        }
+        .row{
+            display: table-row;
+            font-size: 60px;
+            height: 40px;
+            width: 60px;
+        }
+       .cell{
+        display: table-row;
+        border: 1px solid black;
+        padding: 10px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        height: 50px;
+       }
+       .inline-table{
+        display: inline-table;
+        border: 1px solid blue;
+        margin-left: 10px 0;
+         text-shadow: blueviolet 2px 3px 4px;
+         height: 50px;
+       }
+       .inline-table div{
+        display: table-row;
+        background-color:olivedrab;
+        font-weight: bold;
+        height: 40px;
+
+       }
+       .inline-table span{
+        display: table-cell;
+        border: 1px solid rgb(14, 14, 26);
+        padding: 20px;
+        font-size: 70px;
+        background-color: aqua;
+       }
+       .my store{
+        display:grid;
+        gap: 100px;
+        margin-top: 10px;
+         text-shadow: blueviolet 2px 3px 4px;
+         height: 500px;
+       }
+       footer{
+        display: block;
+        background-color: rgb(122, 119, 119);
+        text-align: center;
+        padding: 50px;
+        font-size: 70px;
+        border-radius: 30px;
+         text-shadow: rgb(226, 43, 217) 2px 3px 6px;
+       }
+       
+
+    </style>
+</head>
+<body>
+  <div class="properties"></div>  
+ <header>
+    <h1> ROHINI DISPLAY PROPERTY ASSIGHNMENT </h1>
+ </header>
+ <nav>
+    <a href="">Home</a>
+    <a href="">About</a>
+    <a href="">services</a>
+    <a href="">Contact</a>
+ </nav>
+ <div class="main">
+    <div class="sidebar"> 
+        <h2>Sidebar</h2>
+        <p> This is sidebar area.</p>
+        <div>
+            <span>ITEM </span>
+            <span>PRICE</span>
+        </div>
+       <div>
+        <span>pen</span>
+        <span>10rs</span>
+       </div>
+       <div>
+        <span>book</span>
+        <span>100rs</span>
+       </div>
+    </div>
+    <div class="content">
+        <h2>Main content</h2>
+        <p>This is main content area.</p>
+
+        <div class="contact">
+        <div class="row">
+          <div class="cell">  Phone</div>
+          <div class="cell">+91 6260784900</div>
+        </div><br>
+        <div class="row">
+          <div class="cell">@ Email</div>
+          <div class="cell">nagpurerohini14@gmail.com</div>
+        </div>
+      </div><br>
+      <div class="inline-table">
+        <div>
+            <span>ITEM </span>
+            <span>PRICE</span>
+        </div>
+       <div>
+        <span>pen</span>
+        <span>10rs</span>
+       </div>
+       <div>
+        <span>book</span>
+        <span>100rs</span>
+       </div>
+      </div><br><br>
+        <div class="my store">
+            <img src="https://pbs.twimg.com/media/Fz3KtjQWwAALpWn.jpg:large" width="450" height="450" alt="" >
+            <img src="https://miro.medium.com/1*bQaq5zInfrtACXWXw0lHNg.jpeg"  width="400" height="450"alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmeIKSvqF__3SJCQyq2AoIk6495__d4EYSbw&s"  width="450" height="450" alt="">
+            <img src="https://i0.wp.com/css-tricks.com/wp-content/uploads/2020/06/43150-1.jpg?resize=1024%2C1024&ssl=1"  width="450" height="450"alt="">
+
+        </div>
+    </div>
+ </div>
+ <footer>
+    <p>MY ASSIGHNMENT WEBSITE</p>
+ </footer>
+
+</body>
+</html>
